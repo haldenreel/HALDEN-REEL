@@ -1,3 +1,6 @@
+(function(){
+"use strict";
+
 (()=>{"use strict";
 
 /* Snow Globe toggle (from zerowing.in/toggles) */
@@ -446,5 +449,7 @@ class SnowGlobe extends ToggleBase {
   }
 }
 if (!customElements.get('tg-snowglobe')) customElements.define('tg-snowglobe', SnowGlobe);
+
+})();
 
 })();
